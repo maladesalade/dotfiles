@@ -20,3 +20,7 @@ require('nvim-tree').setup()
 require('lualine').setup()
 
 require('onedark').load()
+
+require('lspconfig')
+
+vim.lsp.enable('clangd')
